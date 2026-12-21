@@ -10,7 +10,7 @@ Spatial assessment of green infrastructure, landscape naturalness and ecosystem 
 * **Study Area:** Peri-Urban and agricultural plain North of Udine (spanning Udine, Tavagnacco, Reana del Rojale, Povoletto), situated at the transition between the moraiinic amphiteater and the Friulian-Isonzo Upper Plain
 * **Authors:** Nicola Francescutto, Roberta Pascolo, Elisa Pauletto, Alberto Targhetta
 
-`figures/01_AOI.png`
+![Area of Interest](figures/01_AOI.jpg)
 
 While the Friuli-Venezia Giulia Regional Landscape Plan (PPR) outlines a connectivity directive South of Udine, no ecological corridor is planned North of the city where the Cormor (West) and Torre (East) river core areas reach their minimum distance. Intensive agriculture, urban sprawl (~20% soil consumption), and linear infrastructure barriers severely fragment East_West ecological connectivity.  
 
@@ -28,9 +28,11 @@ While the Friuli-Venezia Giulia Regional Landscape Plan (PPR) outlines a connect
   * `5`: Forests and riparian woodlands
 * Validated polygon classification accuracy via stratified random point sampling (10 radom points per class) against high-resolution satellite imagery
 
+![Land Use in AOI](figures/02_landuse.jpg)
+
 ### Kernel Density Naturalness Mapping & Impervious Masking
 * Generated a regular 20m sampling grid across non-core areas and computed a **weighted Kernel Density Estimation (KDE)** raster to identify continuous naturalness hotspots and stepping stones (values ranging from 0 to 130.85)
-* Applied a **boolean raster mask* (`0`= impervious surfaces/infrastructure, `1`= permeable/natural land) via Raster Calculator to explicitly model anthropogenic barriers and fragmenting features
+* Applied a **boolean raster mask** (`0`= impervious surfaces/infrastructure, `1`= permeable/natural land) via Raster Calculator to explicitly model anthropogenic barriers and fragmenting features
 
 ### Corridor Optimization & Ecosystem Services Quantification
 * Re-routed and reshaped two baseline PPR Ecological corridors (Corridor A and Corridor B) to maximize overlap with high naturalness clusters while minimizing crossings over urban and major transport barriers
@@ -39,7 +41,7 @@ While the Friuli-Venezia Giulia Regional Landscape Plan (PPR) outlines a connect
     * **Vegetation Soil Erosion Protection** (*Fattore protettivo della erosione del suolo*)
     * **Carbon Sequestration Increment** (*Incremento di carbonio*)
 
-images
+![Kernel Density Naturalness map and rerouted corridors](figures/03_naturalness.jpg)
 
 ---
 
@@ -55,7 +57,10 @@ Re-aligning both corridors substantially increased internal ecological quality w
 
 Naturalness has been quantified uding the values of the pixels resulting from the weighted Kernel Density Estimation (ranging from 0 to 130.85)
 
-### Ecosystem Services Performance (0-4 scale per ES; 0-10 total sum)
+### Ecosystem Services Performance (0-4 scale per ES; 0-11 total sum)
+
+![Total ES map within corridors](figures/04_ecosystem_services_tot.jpg)
+
 | Metric | Corridor A (Optimized) | Corridor B (Optimized) | Key Spatial Pattern |
 | :--- | :---: | :---: | :--- |
 | **Erosion Protection** | **2.84 ± 0.90** | 2.71 ± 0.80 | >60% of both corridors provide *High* erosion protection |
